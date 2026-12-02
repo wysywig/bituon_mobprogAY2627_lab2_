@@ -1,0 +1,25 @@
+{
+  "original_files": 147,
+  "unchanged_original_files": 134,
+  "modified_original_files": [
+    "lib/constants.dart",
+    "lib/main.dart",
+    "lib/screens/home_screen.dart",
+    "lib/screens/profile_screen.dart",
+    "lib/widgets/custom_button.dart",
+    "lib/widgets/custom_info.dart",
+    "lib/widgets/custom_text.dart",
+    "lib/widgets/newsfeed_card.dart",
+    "lib/widgets/notification.dart",
+    "lib/widgets/post_action_button.dart",
+    "lib/widgets/post_card.dart",
+    "pubspec.yaml",
+    "test/widget_test.dart"
+  ],
+  "dart_imports_checked": 44,
+  "asset_paths": "PASS",
+  "platform_files": "Unchanged",
+  "original_photos": "Byte-for-byte unchanged",
+  "flutter_analyze": "NOT RUN: Flutter SDK unavailable",
+  "flutter_test": "NOT RUN: Flutter SDK unavailable"
+}
